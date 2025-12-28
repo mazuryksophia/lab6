@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ЛР №6 — Зовнішні сервіси (Львів)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="container header">
+    <h1>ЛР №6 — Уставляння зовнішніх сервісів (Львів)</h1>
+
+    <nav class="nav">
+      <a href="#maps">Карти</a>
+      <a href="#media">Медіа</a>
+      <a href="#social">Соцмережі</a>
+      <a href="#widgets">Інформери</a>
+      
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section id="maps" class="card">
+      <h2>Google Maps</h2>
+
+      <div class="grid-2">
+        <div class="block">
+          <h3>Карта Львів — супутникова карта</h3>
+          <div class="embed">
+            <iframe title="Львів — супутникова карта" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Львів&t=k&output=embed">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3>Маршрут (Площа Ринок → Львівська політехніка)</h3>
+          <div class="embed">
+            <iframe
+              title="Маршрут до Львівської політехніки"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d10295.533723796633!2d24.026184!3d49.839861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x473add6d7b6d0b0f%3A0x9a12d29a2a0dbe67!2z0J_Qu9C-0YnQsCDQoNC40L3QvtC6LCDQm9GM0LLRltCy!3m2!1d49.841952!2d24.031592999999998!4m5!1s0x473add7b5a7f2d5b%3A0x4f0bb0d0e9cbb1ad!2z0JvRjNCy0ZbQstGB0YzQutCwINC_0L7Qu9GW0YLQtdGF0L3RltC60LAsINCb0YzQstGW0LI!3m2!1d49.8334765!2d24.013978!5e0!3m2!1suk!2sua!4v1735400000000">
+            </iframe>
+          </div>
+        </div>
+      </div>
+<div class="block">
+    <h3>Мітки (Головний корпус ЛП, Площа Ринок, улюблене кафе)</h3>
+
+    <div class="grid-3">
+        <div class="embed">
+            <iframe title="ІКНІ" loading="lazy" allowfullscreen
+                src="https://www.google.com/maps?q=Головний+корпус+Львівської+політехніки&output=embed">
+            </iframe>
+        </div>
+
+        <div class="embed">
+            <iframe title="Площа Ринок" loading="lazy" allowfullscreen
+                src="https://www.google.com/maps?q=Площа+Ринок+Львів&output=embed">
+            </iframe>
+        </div>
+
+        <div class="embed">
+            <iframe title="Coffee Lab Львів" loading="lazy" allowfullscreen
+                src="https://www.google.com/maps?q=Coffee+Lab+Львів+Площа+Ринок&output=embed">
+            </iframe>
+        </div>
+    </div>
+</div>
+      <div class="block">
+        <h3>Львівська Політехніка</h3>
+        <div class="embed wide">
+          <iframe src="https://www.google.com/maps/embed?pb=!4v1766942822643!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGMxUDZhaEFF!2m2!1d49.8357641979765!2d24.01428846035688!3f338.424!4f30!5f0.7820865974627469" 
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="media" class="card">
+      <h2>Мультимедіа</h2>
+
+    <div class="grid-2">
+        <div class="block">
+            <h3>YouTube</h3>
+            <div class="embed">
+            <iframe src="https://www.youtube.com/embed/B6Bu5v5Fw6s" title="YouTube video player" loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+            </div>
+        </div>
+
+        <div class="block">
+          <h3>Vimeo</h3>
+          <div class="embed">
+            <iframe
+              title="Vimeo відео"
+              loading="lazy"
+              src="https://player.vimeo.com/video/76979871?h=8272103f6e"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="block">
+          <h3>Audio (HTML5)</h3>
+          <audio class="audio" controls>
+            <source src="media/music.mp3" type="audio/mpeg" />
+            Ваш браузер не підтримує аудіо.
+          </audio>
+        </div>
+
+     </div>
+    </section>
+
+<section id="social" class="card">
+  <h2>Соціальні мережі</h2>
+
+  <div class="grid-2">
+
+    <!-- FACEBOOK: вбудований пост -->
+    <div class="block">
+      <h3>Facebook (Львівська політехніка)</h3>
+
+      <div id="fb-root"></div>
+      <script async defer crossorigin="anonymous" src="https://connect.facebook.net/uk_UA/sdk.js#xfbml=1&version=v18.0">
+      </script>
+
+      <iframe
+        src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Flvivpolytechnic%2Fposts%2Fpfbid03gLCk9ZtXkLAGw3UmUYHfV1R3ZigYcb1rwewNfTkMqMWcrPrwm2VT2vNTLt9pWsFl&show_text=true&width=500"
+        width="100%" height="700" style="border:none;overflow:hidden" scrolling="no" frameborder="0"
+        allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+      </iframe>
+    </div>
+
+    <!-- INSTAGRAM: вбудований пост -->
+    <div class="block">
+      <h3>Instagram (Lviv Polytechnic)</h3>
+
+      <iframe src="https://www.instagram.com/p/DSps31XjFt4/embed/captioned/" width="100%" height="700" frameborder="0"
+        scrolling="no" allowtransparency="true">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+<section id="widgets" class="card">
+  <h2>Інформери</h2>
+
+  <!-- 3 інформери в ряд -->
+  <div class="inf-row">
+    <!-- Sinoptik (Львів) -->
+    <div class="inf-item">
+      <link rel="stylesheet" href="https://sinoptik.ua/resources/informer/css/informer.css">
+
+      <div class="sin-informer sin-informer_font-Arial sin-informer_theme-light" style="width:200px;" data-lang="uk">
+        <div class="sin-informer__header">
+          <a class="sin-informer__logo-link" href="https://sinoptik.ua" target="_blank" rel="nofollow">
+            <img class="sin-informer__logo-image" width="66" height="20"
+              srcset="https://sinoptik.ua/resources/informer/assets/icons/logo.png, https://sinoptik.ua/resources/informer/assets/icons/logo2x.png 2x"
+              src="https://sinoptik.ua/resources/informer/assets/icons/logo.png" alt="Sinoptik - logo">
+          </a>
+          <p class="sin-informer__date">Погода на найближчий час</p>
+          <p class="sin-informer__time" data-format="24"><span class="sin-informer__time-icon"></span></p>
+        </div>
+
+        <div class="sin-informer__main sin-informer__main_inline">
+          <a class="sin-informer__entry" href="https://sinoptik.ua/pohoda/lviv" target="_blank" rel="nofollow">
+            <p class="sin-informer__location"> Львів </p>
+
+            <div class="sin-informer__primary" style="display: none">
+              <p class="sin-informer__local-time"></p>
+              <p class="sin-informer__temp" data-unit="c"></p>
+              <div class="sin-informer__condition"
+                data-icon-path="https://sinoptik.ua/resources/informer/assets/icons/conditions"></div>
+            </div>
+
+            <div class="sin-informer__secondary" style="display: none">
+              <p class="sin-informer__marker sin-informer__marker_wind" data-unit="ms" data-suffix="м/с"
+                data-directions="Західний,Північно-Західний,Північний,Північно-Східний,Східний,Південно-Східний,Південний,Південно-Західний,Штиль"
+                title="Вітер"><span class="sin-informer__marker-icon"></span></p>
+              <p class="sin-informer__marker sin-informer__marker_humidity" title="Волога"><span
+                  class="sin-informer__marker-icon"></span></p>
+              <p class="sin-informer__marker sin-informer__marker_pressure" data-unit="mm-hg" data-suffix="мм"
+                title="Тиск"><span class="sin-informer__marker-icon"></span></p>
+            </div>
+          </a>
+        </div>
+
+        <div class="sin-informer__footer">
+          Погода на 10 днів від
+          <a class="sin-informer__domain-link" href="https://sinoptik.ua/pohoda/lviv/10-dniv" target="_blank"
+            rel="nofollow">
+            sinoptik.ua
+          </a>
+        </div>
+      </div>
+
+      <script
+        src="https://sinoptik.ua/api/informer/content?loc=bwCOPQ6RBMAlPUoebrAObrFr&cem=cM=yisFYGObtgk50cnbaGn=V2nE5GMu4Cndx2MhnBwNeBQDoPwAS"></script>
+    </div>
+
+    <!-- Kurs.com.ua інформер (один) -->
+    <div class="inf-item">
+      <div id="kurs-com-ua-informer-main-ukraine-300x130-pink-container">
+        <a href="https://old.kurs.com.ua/ua/informer" id="kurs-com-ua-informer-main-ukraine-300x130-pink"
+          title="Курс валют інформер Україна" rel="nofollow" target="_blank">Інформер курсу валют</a>
+      </div>
+    
+      <script>
+        (function () {
+          var iframe = '<iframe src="https://old.kurs.com.ua/ua/informer/inf2?color=pink" width="300" height="130" frameborder="0" scrolling="no"></iframe>';
+          var container = document.getElementById('kurs-com-ua-informer-main-ukraine-300x130-pink');
+          container.parentNode.innerHTML = iframe;
+        })();
+      </script>
+    
+      <noscript>
+        <img src="https://old.kurs.com.ua/static/images/informer/kurs.png" width="52" height="26"
+          alt="kurs.com.ua: курс валют в Україні!" title="Курс валют" />
+      </noscript>
+    </div>
+
+      <script type="text/javascript">
+        (function () {
+          var iframe = '<ifr' + 'ame src="//old.kurs.com.ua/ua/informer/inf2?color=blue" width="300" height="130" frameborder="0" vspace="0" scrolling="no" hspace="0"></ifr' + 'ame>';
+          var container = document.getElementById('kurs-com-ua-informer-main-ukraine-300x130-blue');
+          container.parentNode.innerHTML = iframe;
+        })();
+      </script>
+
+      <noscript>
+        <img src='//old.kurs.com.ua/static/images/informer/kurs.png' width='52' height='26'
+          alt='kurs.com.ua: курс валют в Украине!' title='Курс валют' border='0' />
+      </noscript>
+    </div>
+<script async src="https://public.codepenassets.com/embed/index.js"></script>
+<div class="inf-item time-item">
+  <a href="https://time.is/Lviv" id="time_is_link" rel="nofollow">Львів:</a>
+  <span id="Lviv_z713"></span>
+</div>
+
+<script src="https://widget.time.is/uk.js"></script>
+<script>
+  time_is_widget.init({
+    Lviv_z713: {
+      template: "TIME<br>DATE<br>SUN",
+      date_format: "dayname, dnum monthname year р, week",
+      sun_format: "Схід сонця: srhour:srminute Захід сонця: sshour:ssminute<br>Тривалість дня: dlhoursгод dlminutesхв",
+      coords: "49.8382600,24.0232400"
+    }
+  });
+</script>
+
+    <p class="codepen" data-height="300" data-default-tab="html,result" data-slug-hash="OJMejWJ"
+  data-pen-title="Candy Color Button Animation" data-user="yuhomyan"
+  style="height: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">
+  <span>See the Pen <a href="https://codepen.io/yuhomyan/pen/OJMejWJ">
+      Candy Color Button Animation</a> by Yuhomyan (<a href="https://codepen.io/yuhomyan">@yuhomyan</a>)
+    on <a href="https://codepen.io">CodePen</a>.</span>
+</p>
+
+  <div class="conv-col">
+    <div class="inf-item">
+      <div id='gcw_mainFYJNIzdpj' class='gcw_mainFYJNIzdpj'></div>
+      <a id='gcw_siteFYJNIzdpj' href='https://freecurrencyrates.com/en/'>FreeCurrencyRates.com</a>
+      <script>
+        function reloadFYJNIzdpj() {
+          var sc = document.getElementById('scFYJNIzdpj');
+          if (sc) sc.parentNode.removeChild(sc);
+          sc = document.createElement('script');
+          sc.type = 'text/javascript';
+          sc.charset = 'UTF-8';
+          sc.async = true;
+          sc.id = 'scFYJNIzdpj';
+          sc.src = 'https://freecurrencyrates.com/en/widget-vertical?iso=USD-EUR-GBP-JPY-CNY-XUL&df=2&p=FYJNIzdpj&v=fits&source=fcr&width=230&width_title=0&firstrowvalue=1&thm=aaaaaa,ffffff,FF6B7F,DB4865,FFFFFF,4297D7,ffffff,2C4359,000000&title=Currency%20Converter&tzo=-120';
+          var div = document.getElementById('gcw_mainFYJNIzdpj');
+          div.parentNode.insertBefore(sc, div);
+        }
+        reloadFYJNIzdpj();
+      </script>
+    </div>
+
+    
+  </div>
+</section>
+
+
+
+  </main>
+
+  <footer class="container footer">
+    <span>ЛР №6 Мазурик Софії</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
